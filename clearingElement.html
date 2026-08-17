@@ -1,0 +1,19 @@
+<!DOCTYPE HTML>
+<html>
+<body>
+    <ol id="elem">
+        <li>Hello</li>
+        <li>World</li>
+      </ol>
+      
+      <script>
+        function clear(elem) { 
+            //elem.remove();//this will remove elem itself not the content in it
+            // set the elemts html to empty:
+            elem.innerHTML = '';
+        }
+      
+        clear(elem); // clears the list
+      </script>
+</body>
+</html>
