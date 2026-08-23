@@ -4,14 +4,9 @@
         {
             "type": "chrome",
             "request": "launch",
-            "name": "Open forLoops (index.html)",
-            "file": "${workspaceFolder}/index.html"
-        },
-        {
-            "type": "chrome",
-            "request": "launch",
-            "name": "Open whileLops.html",
-            "file": "${workspaceFolder}/whileLops.html"
+            "name": "Open localhost (map.js)",
+            "url": "http://localhost:3456/",
+            "webRoot": "${workspaceFolder}"
         }
     ]
 }
