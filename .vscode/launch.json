@@ -4,9 +4,8 @@
         {
             "type": "chrome",
             "request": "launch",
-            "name": "Open localhost (map.js)",
-            "url": "http://localhost:3456/",
-            "webRoot": "${workspaceFolder}"
+            "name": "Open forloopexercise.html",
+            "file": "${workspaceFolder}/forloopexercise.html"
         }
     ]
 }

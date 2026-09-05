@@ -1,0 +1,36 @@
+/* Todo list styles */
+
+body {
+    background-color: black;
+    color: rgb(172, 178, 183);
+    max-width: 600px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+div {
+    display: flex;
+    
+    flex-direction: row;
+    
+}
+
+li {
+    padding: 60px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+ul {
+    width: 100%;
+}
+
+.done {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
